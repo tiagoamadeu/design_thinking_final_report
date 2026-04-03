@@ -1,0 +1,789 @@
+\documentclass[11pt,a4paper]{article}
+%\documentclass[10pt,a4paper,twocolumn]{article}
+
+% =======================
+% Pacotes básicos
+% =======================
+\usepackage[english]{babel}
+
+\usepackage[margin=1.8cm]{geometry}  % margens
+\usepackage{setspace}                % espaçamento de linha
+\setstretch{1.15}
+
+% =======================
+% Parágrafos e indentação
+% =======================
+\setlength{\parindent}{0pt}   % remove recuos de parágrafo
+\setlength{\parskip}{0.8em}   % aumenta ligeiramente o espaço entre parágrafos
+
+% =======================
+% Listas sem recuo e sem espaçamento extra
+% =======================
+\usepackage{enumitem}
+\setlist[itemize]{
+    left=1em,
+    labelsep=0.5em,
+    topsep=0pt,
+    partopsep=0pt, 
+    parsep=0pt,
+    itemsep=0.5em
+}
+\setlist[enumerate]{
+    left=1em,
+    labelsep=0.5em,
+    topsep=0pt,
+    partopsep=0pt,
+    parsep=0pt,
+    itemsep=0.5em
+}
+
+% =======================
+% Ambientes quote sem recuo
+% =======================
+\usepackage{etoolbox}
+\AtBeginEnvironment{quote}{\parindent0pt \topsep0pt \partopsep0pt}
+\AtBeginEnvironment{quotation}{\parindent0pt \topsep0pt \partopsep0pt}
+
+% =======================
+% Figuras e legendas
+% =======================
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{subcaption}
+\captionsetup[subfigure]{justification=centering}
+
+% =======================
+% Tabelas
+% =======================
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{ragged2e}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\RaggedLeft\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\Centering\arraybackslash}p{#1}}
+
+% =======================
+% Matemática
+% =======================
+\usepackage{amsmath, amssymb}
+
+% =======================
+% Títulos sem recuo e run-in para paragraph
+% =======================
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{*2}{*1}
+\titlespacing*{\subsection}{0pt}{*2}{*1}
+\titlespacing*{\subsubsection}{0pt}{*1.5}{*0.5}
+\titlespacing*{\paragraph}{0pt}{*1}{*0}[\\]
+\titleformat{\paragraph}[runin]{\bfseries}{\theparagraph}{1em}{}[\\]
+
+% =======================
+% Citações e bibliografia
+% =======================
+\usepackage{csquotes}
+\usepackage[backend=biber,style=apa,maxcitenames=2,uniquename=false]{biblatex}
+\addbibresource{ref/refs.bib}
+
+% =======================
+% Hiperlinks
+% =======================
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=blue,
+    urlcolor=blue
+}
+
+% =======================
+% Sublinhar texto
+% =======================
+\usepackage{xcolor}
+\usepackage{soul}
+\usepackage{soulutf8}
+\sethlcolor{yellow!40}
+%\sethlcolor{yellow}
+
+% =======================
+% Data
+% =======================
+\usepackage[english]{datetime2}
+
+
+% =======================
+% Informações do artigo
+% =======================
+
+\title{
+    % Logo pequeno no topo
+    \includegraphics[width=0.25\textwidth]{figures/Instituto_Superior_Técnico_logo.png} 
+    \\[\fill] % Empurra o título para o centro
+    
+    \textbf{Design Thinking Research Dossier} \\
+    \vspace{0.5cm}
+    \huge Geotechnical Structures Behavior Analysis using Pattern Detection from Earth Observation Data
+    \\[\fill] % Empurra o resto para baixo
+}
+
+\author{
+    \textbf{Tiago Henrique} \\
+    %\small PhD Research Plan in Civil Engineering \\
+    PhD in Civil Engineering \\
+    \vspace{1.5cm} \\
+    \textbf{Supervisors:} \\
+    Rui Carrilho Gomes \\
+    Ana Paula Falcão
+}
+
+\date{\vspace{1cm} Lisboa, \today}
+
+% =======================
+% Documento
+% =======================
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \maketitle
+    \thispagestyle{empty}
+\end{titlepage}
+
+\newpage
+
+\tableofcontents
+\newpage  % Opcional: para o texto começar na próxima página
+
+% Desativa o espaçamento extra apenas para título e abstract
+{\setlength{\parskip}{0pt}
+% \noindent\textbf{Keywords:} Geotechnical structures behaviour, Earth observation data, Machine learning, Pattern detection, Dam monitoring
+
+% \begin{abstract}
+% Understanding and predicting the behaviour of geotechnical structures is still a complex challenge. Traditional methods often fail to fully capture the complexities of these structures, which include challenges such as slope instabilities, dam behaviour, and landslides. To address these issues, significant advances have been made in Earth observation techniques, such as radar interferometry and satellite imagery, as well as in machine learning tools. These developments have provided new opportunities for monitoring and predictive modelling.
+% This review explores the application of Earth observation techniques, such as InSAR, for detecting ground displacement and deformation. It also examines the role of machine learning in analysing large datasets, detecting patterns and anomalies, and predicting potential geotechnical failures. Despite these advancements, challenges remain, particularly regarding the reliance on high-quality data and the integration of advanced algorithms into practical applications.
+% \end{abstract}
+% }
+
+% Agora ativa o parskip normal para o resto do documento
+\setlength{\parskip}{0.8em}
+
+
+\section{Research Context and Initial Problem}
+
+hkjhkj
+
+\subsection{original research motivation}
+
+\subsection{initial assumptions}
+
+kjlk
+
+\section{Discovery}
+
+\subsection{stakeholder mapping}
+
+\subsection{evidence from literature}
+
+hjkllk
+
+\section{Problem Reframing}
+
+\subsection{Redefined Research Problem}
+
+\subsection{refined or alternative research questions}
+
+\subsection{Justification of Changes}
+
+lkj
+
+\section{Ideation and Conceptual Exploration}
+
+\subsection{divergent research ideas}
+
+\subsection{discarded options (and why)}
+
+
+\section{Research Design}
+
+\subsection{research methodology}
+
+\subsection{data collection tools (drafts)}
+
+\subsection{analytical strategy}     
+
+
+\section{Testing and Iteration}
+
+\subsection{feedback received (peers, supervisors, stakeholders)}
+
+\subsection{iterations made}
+
+\subsection{risks and limitations}
+
+
+\section{Communication Strategy}
+
+\subsection{visual or narrative representation of results}
+
+\subsection{target publication or impact pathway}
+
+
+\section{Reflection}
+
+\subsection{what the course changed in the research}
+
+\subsection{limits of the approach}
+
+\subsection{how it will inform the PhD going forward}
+
+
+
+
+
+\section{Introduction}
+
+% -----------------------------------------------------------------------------
+% 1.1 CONTEXTO: O "Padrão de Ouro" e a sua Vulnerabilidade
+
+% NOTAS: Mata (2023), Hariri-Ardebili (2023), Salazar (2017), De Sortis (2007).
+% NOTA ESTRUTURAL: Importância da monitorização (Pilar da Segurança). 
+% MÉTODO: Referir métodos in-situ como "padrão de ouro" (Pêndulos, Piezómetros) para não ofender a engenharia clássica.
+% GAP DE TRANSIÇÃO: Métodos tradicionais são pontuais, caros e não holísticos.
+% -----------------------------------------------------------------------------
+\subsection{Contexto}
+% Geotechnical structures, particularly large-scale dams, play a critical role in global infrastructure, environmental management, and energy generation. Ensuring their structural integrity is paramount to preventing catastrophic failures. Traditionally, monitoring systems have focused on "observing the main actions and characterising the quasi-static structural response" \parencite{mataAnalysisInterpretationObserved2023}. These methods, based on physical inspections and \textit{in-situ} instrumentation, have long been the standard for ensuring stability. Since 1967, the Hydrostatic-Seasonal-Time (HST) model, first proposed by Willm and Beaujoint, has remained the most popular data-based behavior model in dam engineering \parencite{salazar2017}. However, as the scale and complexity of modern projects increase, these traditional methods have become "increasingly insufficient" \parencite{hariri-ardebili2023}. A significant challenge lies in the reliability of instruments placed in "hostile environments, where humidity, temperature change, and freeze" put any mechanical or electronic tool to the test \parencite{desortis2007}, making the case for more robust, remote-sensing-based frameworks, especially in remote areas.
+
+Geotechnical structures, particularly large-scale dams, are essential for global energy and environmental management. Ensuring these structures are safe is vital to prevent disasters. Traditionally, monitoring has focused on "observing the main actions and characterising the quasi-static structural response" \parencite{mataAnalysisInterpretationObserved2023}. These standard methods rely on physical inspections and instruments installed directly on the dam (in-situ instrumentation).
+
+Since 1967, the most common way to analyze this data has been the Hydrostatic-Seasonal-Time (HST) model, which looks at how water levels and air temperature affect the dam \parencite{salazar2017}. However, as dams become larger and more complex, these traditional methods are becoming "increasingly insufficient" \parencite{hariri-ardebili2023}.
+
+A major challenge is that many instruments are "placed in hostile environments, where humidity, temperature change, and freeze" test the limits of mechanical and electronic tools \parencite{desortis2007}. Because these sensors can fail or be hard to reach, there is a strong interest in satellite-based Earth Observation (EO). Specifically, a technique called Multi-Temporal InSAR (MT-InSAR) has revolutionized how we monitor ground and structure movements.
+
+Unlike traditional sensors that must be physically attached to the dam, MT-InSAR uses radar signals to measure displacements from space with millimetre-level precision \parencite{xie2022, cernuto2026}. Because it works in any weather or lighting condition, this technology provides a way to monitor dams from a distance, even in remote areas. These satellite-based frameworks offer a more robust and continuous way to ensure safety, acting as a powerful complement to traditional monitoring.
+
+\hl{\mbox{\parencite{mataAnalysisInterpretationObserved2023}} "Traditionally, monitoring systems of large concrete dams have been based on observing the main actions and characterising the quasi-static structural response.}
+
+\hl{\mbox{\parencite{hariri-ardebili2023}} "Traditional dam safety methods, based on visual inspections and manual monitoring, have long been the standard for ensuring the stability and safety of dams. However, as the scale and complexity of dam projects have increased, these methods have become increasingly insufficient."}
+
+\hl{\mbox{\parencite{salazargonzalez2017}} "Linear regression is the simplest statistical technique, appropriate to reproduce certain phenomena. It is also the basis of the most popular data-based behaviour model in dam engineering: the Hydrostatic-Season-Time (HST). It was first proposed by Willm and Beaujoint  in 1967."}
+
+\hl{\mbox{\parencite{ruiz-armenteros2023}} "Periodic in-person inspections by specialized technicians are conducted to maintain the facilities, ranging from daily to annual visits.}
+
+\hl{\mbox{\parencite{desortis2007}} "Actually it is not easy to get reliable measures by means of instruments often placed in hostile environments, where humidity, temperature change, freeze and uncomfortable access put to the test any kind of mechanical and electronic tool." isto pode ser útil para justificar a framework e ser utilizada em áreas mais remotas}
+
+% -----------------------------------------------------------------------------
+% 1.2 AVANÇOS INSAR: MT-InSAR (PSInSAR, SBAS)
+
+% NOTA: Ruiz-Armenteros (2018) refere que ainda não é uma aplicação generalizada.
+% NOTA ZOTERO: Avanços InSAR e EO. 
+% CITAÇÕES: Xie et al. (2022), Cernuto et al. (2026) - Precisão milimétrica.
+% CITAÇÃO DIRETA CERNUTO: "The separate analyses of ascending and descending geometries revealed 
+% their complementarity, suggesting that their integration represents a potential advancement..."
+% TÉCNICAS: PSInSAR (estabilidade longo prazo) e SBAS (deformação localizada).
+% -----------------------------------------------------------------------------
+\subsection{Avanços Insar e EO}
+
+Recent advancements in Multi-Temporal InSAR (MT-InSAR) have revolutionized geotechnical monitoring, offering millimetre-level precision regardless of lighting or weather conditions \parencite{xie2022, cernuto2026}. Within the InSAR family, specialized approaches such as Persistent Scatterer (PSInSAR) and Small Baseline Subset (SBAS) have gained prominence for their ability to detect subtle ground movements \parencite{hariri-ardebiliAdvancesDamEngineering2020}. However, structural monitoring of dams using MT-InSAR is not yet a widespread application \parencite{ruiz-armenteros2018}. Nevertheless, previous achievements suggest these techniques can support warning systems by adding redundancy at a low cost.
+
+\hl{\mbox{\parencite{marchamalo-sacristan2023}} ""}
+
+% -----------------------------------------------------------------------------
+% 1.3 OPORTUNIDADE: O advento do EGMS e a Sofisticação da IA
+
+% NOTA: Ruiz-Armenteros (2023) destaca o EGMS como complemento ao on-site.
+% NOTA EGMS: Oportunidade técnica pós-2022. 
+% ENQUADRAMENTO: Copernicus Land Monitoring Service, EEA e ESA.
+% GAP DE DADOS: Big Data disponível, mas pouca validação em barragens de betão (Alqueva).
+% CITAÇÃO: Maes (2025) - EGMS para mapeamento de infraestruturas.
+% -----------------------------------------------------------------------------
+\subsection{Oportunidade}
+% A significant technological opportunity emerged in 2022 with the launch of the European Ground Motion Service (EGMS), part of the Copernicus Land Monitoring Service. Funded by the European Commission and implemented by the European Environment Agency (EEA) in collaboration with the European Space Agency (ESA), the EGMS represents the first continental-scale application of InSAR. It addresses previous barriers regarding data cost and processing complexity by providing standardized, open-access displacement data derived from the Sentinel-1 constellation. While recent works have begun exploring EGMS for infrastructure mapping \parencite{maes2025}, its systematic application and validation in large-scale concrete dams remain limited.
+
+A major technological opportunity emerged in 2022 with the launch of the European Ground Motion Service (EGMS). This service is part of Copernicus, the European Union's Earth Observation program, and is supported by the European Space Agency (ESA), the organization responsible for developing and launching the satellites.
+
+The EGMS provides standardized, open-access displacement data derived from the Sentinel-1 satellite constellation. This data complements on-site monitoring by offering "broader spatial coverage and continuous monitoring capabilities" \parencite{ruiz-armenteros2023}. By examining the temporal patterns in these satellite time series, it is possible to identify long-term trends or seasonal variations that are critical for assessing risks. At the same time, Artificial Intelligence (AI) models are becoming more sophisticated, opening "fresh opportunities for dam’s digital and intelligent development" \parencite{cao2025}.
+
+\hl{\mbox{\parencite{ruiz-armenteros2023}} "In addition to on-site monitoring techniques, the EGMS complements these methods by offering broader spatial coverage and continuous monitoring capabilities. It assists in identifying areas of interest for further investigation and validation, allowing dam operators and authorities to allocate their resources effectively."}
+
+\hl{\mbox{\parencite{ruiz-armenteros2023}} "The EGMS generates time series data that illustrate the evolution of ground motion over a specific period. By examining the temporal patterns of ground displacement, it becomes possible to identify longterm trends or seasonal variations in the dam's behavior and its surroundings. This information is valuable for understanding the dam's stability and assessing any changes that may pose a risk."}
+
+\hl{\mbox{\parencite{cao2025}} "After decades of research, AI in particular are becoming increasingly sophisticated. Theses open up fresh opportunities for dam’s digital and intelligent development (Sun et al., 2018; Zhang et al., 2019)."}
+
+% \parencite{hariri-ardebili2023} "AI-based analysis can help in reducing the time and cost associated with manual analysis, making it more efficient, especially for large-scale structures such as dams."
+
+% \parencite{hariri-ardebili2023} "The small surface displacements caused by the dam’s construction or by the subsurface movement of soil and rock can be measured by satellite to help identify potential stability problems."
+
+% \parencite{hariri-ardebili2023} "In summary, the strengths of remote sensing and satellite monitoring technology are: (i) provides wide-area coverage and frequent data acquisition for monitoring dam conditions, (ii) allows monitoring of parameters such as land deformation, water levels, and vegetation growth, and (iii) supports early warning systems for potential hazards and environmental changes."
+
+% \parencite{hariri-ardebili2023} "Despite the potential benefits of AI, several challenges need to be addressed before it can be fully integrated into dam engineering."
+
+% \parencite{cernuto2026} "Interferometric Synthetic Aperture Radar (InSAR) has emerged as a particularly promising technique in this context8,9, 17 offering the ability to measure ground displacements in a non-invasive manner, regardless of lighting or weather conditions, and 18 over wide areas with millimetre-level precision"
+
+% \parencite{cernuto2026} "The study provided a systematic assessment of the interferometric observability of landslides interacting with linear infras449 tructure, integrating EGMS data with the IFFI inventory to identify the conditions under which significant deformations can 450 be detected. The analysis conducted in Emilia-Romagna and Umbria confirmed that the effectiveness of radar observation is 451 strongly influenced by the geomorphological and geometric characteristics of the slopes, highlighting differences related to both 452 morphology and the orientation of the phenomena. The separate analyses of ascending and descending geometries revealed 453 their complementarity, suggesting that their integration represents a potential advancement toward a more comprehensive 454 characterization of deformation phenomena."
+
+% \parencite{cernuto2026} "Overall, the proposed method provides an operational framework for large-scale evaluation of 466 landslide–infrastructure interaction, serving as a valuable preliminary support for risk management and the planning of more 467 detailed investigations."
+
+% \parencite{gaoApplicationMachineLearning2024} "This indicates that machine learning can be used across all stages of geotechnical engineering—that is, its applications can cover the full geotechnical engineering lifecycle."
+
+% \parencite{foroughnia2025} "One promising approach is satellite Remote Sensing (RS) technology, which enables the observation of the Earth’s surface without the need for physical presence."
+
+% -----------------------------------------------------------------------------
+% 1.4 ESTUDOS PRÉVIOS E FERRAMENTAS: SARClust e SIAGUA
+
+% NOTA: Roque (2023) e o projeto SIAGUA em Espanha.
+% NOVO: ESTUDOS PRÉVIOS EM BARRAGENS (A ponte para as limitações)
+% Aqui referes quem já usou InSAR em barragens (Schlögl, etc.)
+% -----------------------------------------------------------------------------
+\subsection{Estudos prévios em barragens}
+
+Several studies have explored InSAR displacement series for dam monitoring. Projects like SIAGUA in Spain have focused on using Copernicus data as routine tools for dam safety assessment \parencite{ruiz-armenteros2023}. SARClust tool have introduced semi-automatic clustering of InSAR time series to group points with "homogeneous behavior" \parencite{roque2023}. However, many of these efforts focus on retrospective analysis rather than continuous operational safety frameworks.
+
+\hl{\mbox{\parencite{roque2023}} "In this study, a new tool for semiautomatic analysis of InSAR displacement time series is presented, called SARClust—Clustering of InSAR displacement time series. The tool forms clusters of InSAR measurement points with homogeneous behavior. This means the points in each cluster present similar displacement time series among themselves, but different from the displacement time series of the points in other clusters."}
+
+\hl{\mbox{\parencite{ruiz-armenteros2023}} "The SIAGUA project, funded by the Spanish Ministry of Science and Innovation, focuses on applying the Copernicus land monitoring program and other satellite radar sensors as routine tools for monitoring dams, large ponds, and their surroundings. EGMS is used to provide initial deformation data to dam managers, enabling surveillance of the infrastructures under their responsibility."}
+
+\hl{\mbox{\parencite{ruiz-armenteros2023}} "The SIAGUA project in Spain utilizes EGMS to monitor dams and surrounding areas, providing surveillance information to dam managers."}
+
+\hl{\mbox{\parencite{ruiz-armenteros2018}} "Structural monitoring of dams using MT-InSAR is not yet a widespread application and only a relative few number of studies have been conducted during the past 15 years for structural health monitoring of dams using SAR data12-24. However, these achievements allowed to conclude that MT-InSAR techniques have the potential to support the development of new and more effective means of monitoring and analyzing the health of dams and add redundancy, at low cost, to support and assist warning systems."}
+
+% -----------------------------------------------------------------------------
+% 1.5 LIMITAÇÕES: A Crítica ao LOS e à Rigidez da IA
+
+% NOTA: Salazar (2021) e Ruiz-Armenteros (2023) sobre o LOS confusion.
+% NOTA LIMITAÇÕES: Hariri-Ardebili (2023).
+% CITAÇÃO DIRETA 1: "relies on satellite availability and suitable imaging conditions..."
+% CITAÇÃO DIRETA 2: "Machine learning models require large amounts of high-quality data... 
+% dam engineering data is often limited, incomplete, and scattered."
+% -----------------------------------------------------------------------------
+\subsection{Limitações (referidas por outros autores)}
+
+Despite these benefits, practical integration remains challenging. Machine Learning (ML) models, though often more capable than HST of reproducing non-linear effects, typically focus on specific case studies or arch dam typologies, which represent only 5\% of dams worldwide \parencite{salazarAnomalyDetectionDam2021}. Furthermore, the technical nature of radar data presents a barrier; the "practical utility of solely LOS (Line-of-Sight) deformation is limited for users unfamiliar with InSAR," often leading to confusion among dam managers accustomed to horizontal and vertical displacement \parencite{ruiz-armenteros2023}. Additionally, users must be cautious of EGMS data accuracy, as discrepancies compared to ground truth can sometimes reach 5–10 mm/yr due to atmospheric or geometric artifacts \parencite{crosetto2025}.
+
+\hl{\mbox{\parencite{salazarAnomalyDetectionDam2021}} "There is a growing interest in the application of innovative tools in dam monitoring data  analysis. Although only HST is fully implemented in engineering practice, the number of  publications on the application of other methods has increased considerably in recent years,  specially NN.  It seems clear that the models based on ML algorithms can offer more accurate estimates  of the dam behaviour than the HST method in many cases. In general, they are more suitable  to reproduce non-linear effects and complex interactions between input variables and dam  response.  However, most of the published works refer to specific case studies, certain dam typologies  or determined outputs. Many focus on radial displacements in arch dams, although this  typology represents roughly 5 of dams in operation worldwide."}
+
+\hl{\mbox{\parencite{salazarAnomalyDetectionDam2021}} "From a practical viewpoint, data-based models should also be user-friendly and easily  understood by civil engineering practitioners, typically unfamiliar with computer science,  who have the responsibility for decision making."}
+
+\hl{\mbox{\parencite{salazar2017}} "The most popular data-based approach for dam monitoring analysis is the hydrostatic-seasonal-time (HST) model. It was first proposed by Willm and Beaujoint in 1967 [9] to predict displacements in concrete dams, and has been widely used since."}
+
+\hl{While EGMS provides a continental-scale baseline, its application to specific infrastructure like dams must account for inherent InSAR limitations, such as...:}
+
+\hl{\mbox{\parencite{crosetto2025}}, "Some of the results show a good agreement between EGMS and the ground truth, both in terms of deformation velocity (absolute differences below 1–2 mm/yr) and time series (standard deviation of differences below 5 mm). However, this cannot be said generally. In some cases, the differences in the deformation velocities (EGMS vs. ground truth) are far from the millimetre-per-year precision, which is sought. For instance, differences in the range of 5–10 mm/yr can be found. The same is true for the time series, where biases up to 10–20 mm or peaks of the same order of magnitude occur."}
+
+\hl{\mbox{\parencite{ruiz-armenteros2023}} "However, utilizing InSAR technology requires specialized knowledge of various processing algorithms and significant computational resources."}
+
+
+% -----------------------------------------------------------------------------
+% 1.6 RESEARCH GAP: As "Ilhas Isoladas" e o Problema da Escala Ortho
+
+% NOTA: Justificar por que a união Ascendente+Descendente é a chave.
+% NOTA RESEARCH GAP: Integração InSAR + ML + Traditional Methods.
+% ANALOGIA: Atualmente, estas três áreas funcionam como "ilhas isoladas" (Silos).
+% CITAÇÃO CAO (2025): "application of these technologies in dam is still in its infancy."
+% MÉTODOS CLUSTERING: K-Means, Hierarchical, DTW.
+% GAP DE COMUNICAÇÃO: Falta de linguagem comum entre radar e engenharia civil (Autor 2018).
+% -----------------------------------------------------------------------------
+
+% -----------------------------------------------------------------------------
+% 1.6 RESEARCH GAP: As "Ilhas Isoladas" (Integração ML, EGMS e Métodos Tradicionais)
+% NOTA: Explicar que o problema não é a falta de ferramentas, mas a falta de 
+% ligação entre elas. Definir cada "ilha" brevemente.
+% -----------------------------------------------------------------------------
+
+\subsection{Research Gap}
+
+A critical research gap persists where satellite remote sensing, machine learning, and traditional monitoring operate as "isolated islands" with minimal synergy. The main issue is the lack of integration between these three areas: 
+
+(i) The EGMS island provides regional displacement data, yet it remains abstract for dam managers due to the complexity of Line-of-Sight (LOS) geometry and atmospheric noise \parencite{ruiz-armenteros2023}; 
+
+(ii) The Machine Learning island offers powerful modeling capabilities, but often lacks the "engineering judgement" and physical grounding required for high-stakes safety decisions \parencite{salazarAnomalyDetectionDam2021}; 
+
+(iii) The Traditional Monitoring island provides the "ground truth" through high-precision \textit{in-situ} instruments like pendulums, but is limited by its inability to capture the wide-area behavior of the structure and its surrounding environment. 
+
+This separation makes it difficult to turn complex satellite data into clear safety information that engineers can use. A major technical problem is that the standard EGMS "Ortho" data uses a 100-meter grid. This resolution is too coarse to show the small, local movements of a specific dam structure \parencite{ruiz-armenteros2023}. To overcome this, integrating data from both ascending and descending satellite orbits is essential. By combining these two perspectives, we can move beyond the 100-meter limitation and more accurately detect structural movements. This approach allows us to transform raw radar signals into the vertical and horizontal displacements that dam managers actually need. There is, therefore, an urgent need for a new framework that brings these three areas together, finally closing the communication gap between satellite experts and civil engineers.
+
+\hl{\mbox{\parencite{ruiz-armenteros2023}} "However, the Ortho products, which represent the vertical and east-west deformation, are not useful for this dam due to its relatively small size. A 100meter resample is too large to accurately characterize the vertical and east-west deformation patterns, as it does not capture local movements. Moreover, the Ortho products from the EGMS are not suitable for comparison with on-site measurements such as leveling over the dam's crest or berms." isto é muito importante para justificar a importância da combinação das órbitas ascendente e descendente}
+
+\hl{\mbox{\parencite{ruiz-armenteros2023}} "While the EGMS is highly beneficial for dam managers, the practical utility of solely LOS deformation is limited for users unfamiliar with InSAR, as the deformation is projected in the LOS direction. Dam managers are accustomed to working with deformations in the horizontal and vertical directions, and the deformation in the LOS direction can lead to confusion.}
+
+
+% \subsection{Research Gap}
+% "Apesar destas frameworks existentes [Citar as que leste], nota-se um gap na integração automática com ML para o Dam Safety." Narrativa: Dizes que a IA em barragens ainda está na "infância" (citas o review paper). Explicas o grande Gap: há quem use satélite (geodesia) e quem use IA (algoritmos), mas quase ninguém os integrou para o Dam Safety. A "Bomba": Citas o autor de 2018 sobre a "falta de linguagem comum" para justificar por que é que essa integração ainda não aconteceu.
+
+% \parencite{cao2025} "Since AI make it convenient to solve many problems, including image recognition, data mining, and 3D reconstruction, it has been used to address many challenges in a variety of fields. However, the application of these technologies in dam is still in its infancy. More extensive  Fig. 14. Performance comparison of different IA algorithms on uniform datasets. research is required to make the technology solve more complex problems and gain wider application."
+
+% \parencite{hariri-ardebili2023} "However, several challenges need to be addressed before AI can be fully integrated into dam engineering, including data quality and availability, algorithmic transparency, and ethical considerations."
+
+% -----------------------------------------------------------------------------
+% 1.7 SOLUÇÃO: SAFE-DAM e o caso Alqueva
+
+% NOTA SOLUÇÃO: Framework SAFE-DAM.
+% CONTRIBUTO: Integrar EGMS + Clustering para indicadores operacionais.
+% VALIDAÇÃO: Caso real Alqueva vs Pêndulos (Ground Truth).
+
+% "Este artigo propõe a framework SAFE-DAM para resolver este gap..." Narrativa: "Para preencher este desafio em aberto, este trabalho propõe uma framework que integra dados EGMS e Clustering para converter sinais de satélite em indicadores operacionais no Alqueva."
+% -----------------------------------------------------------------------------
+\subsection{Solução}
+
+To address this challenge, this paper proposes the SAFE-DAM (Satellite Automated Framework for Engineering of Dams). This framework integrates EGMS data with Machine Learning clustering algorithms to transform massive satellite datasets into operational safety indicators. Unlike purely theoretical studies, this work validates the SAFE-DAM methodology using a dataset from the Alqueva Dam. By cross-referencing InSAR-derived clusters with \textit{in-situ} measurements, this research demonstrates how satellite monitoring can complement traditional methods, ensuring that "engineering judgement based on experience" remains central to interpreting automated results \parencite{salazarAnomalyDetectionDam2021}.
+
+% ----------------------------------------------------------------------------
+% ----------------------------------------------------------------------------
+
+\section{Methodology}
+
+Mostrar que insar é fiável.
+
+Clustering para detectar padrões de comportamento: hierárquico + dtw.
+
+Grid: 20x20m, 50x50m, 100x100m.
+
+
+\hl{\mbox{\parencite{cernuto2026}} "To quantify the interferometric coverage of landslide phenomena, each landslide polygon was divided into a regular grid of square cells, each measuring 25 metres per side. This grid size was chosen as a compromise between two contrasting needs: on one hand, a grid that is too large may lead to an overly generalised representation, where a few interferometric points cover extensive portions of the landslide, resulting in a loss of spatial detail; on the other hand, an excessively fine grid increases the likelihood of cells containing no data, due to the limited density of PSs in the EGMS datasets. The analysis was carried out separately for each orbital geometry (ascending and descending)."}
+
+\hl{\mbox{\parencite{cernuto2026}} "each landslide polygon was discretised using square cells of 25×25 m. Each cell was assigned a representative 206 value corresponding to the median of the LOS velocities of the PSs contained within it (Figs. 5a, b). The use of the median 207 provides a robust estimate of the local central tendency, reducing the influence of outliers or typical InSAR-related disturbances, 208 such as atmospheric noise, anomalous reflections, or phase discontinuities. Once median velocity values were assigned to 209 each cell, it became possible to describe the internal deformation pattern of each landslide polygon through a histogram of the 210 cell-based median velocities, providing an empirical representation of the spatial variability of the phenomenon."}
+
+\hl{\mbox{\parencite{cernuto2026}} "Processing ascending and descending geometries separately proved essential 417 to highlight the influence of viewing direction and the complementarity between datasets: phenomena poorly visible in one 418 geometry were often detectable in the other, confirming that integrating both perspectives reduces shadow zones and provides a 419 more complete picture of interferometric observability."}
+
+\hl{\mbox{\parencite{foroughnia2025}} "A well-established method that provides building-level information is Multi-Temporal Interferometric SAR (MT-InSAR), which uses stacks of SAR images. Thanks to the all-weather image acquisition capability of SAR sensors and their ability to cover large areas with short revisit times (Macchiarulo et al., 2024), MT-InSAR can monitor extensive regions affected by earthquakes using frequent SAR data. Additionally, high-resolution SAR data can be freely available through open data programs (ESA, 2024), making it well suited to accurate building-level assessments (Macchiarulo et al., 2024). The MT-InSAR technique identifies stable points, known as Persistent Scatterers (PSs), by analysing stacks of SAR images taken over time from the same area. These PSs typically correspond to man-made objects such as buildings, enabling detailed monitoring of changes at the building level. MTInSAR has been widely used for long-term displacement monitoring in urban areas (Ciampalini et al., 2014; Bianchini et al., 2015; Foroughnia et al., 2019). However, no study has yet explored this technique to assess post-earthquake building reconstruction, nor has it been utilised to support field investigations."}
+
+\subsection{Displacements calculation and validation}
+
+\hl{\mbox{\parencite{ruiz-armenteros2023}} "However, the Ortho products, which represent the vertical and east-west deformation, are not useful for this dam due to its relatively small size. A 100meter resample is too large to accurately characterize the vertical and east-west deformation patterns, as it does not capture local movements. Moreover, the Ortho products from the EGMS are not suitable for comparison with on-site measurements such as leveling over the dam's crest or berms." isto é muito importante para justificar a importância da combinação das órbitas ascendente e descendente}
+
+\hl{\mbox{\parencite{ruiz-armenteros2023}} "While the EGMS is highly beneficial for dam managers, the practical utility of solely LOS deformation is limited for users unfamiliar with InSAR, as the deformation is projected in the LOS direction. Dam managers are accustomed to working with deformations in the horizontal and vertical directions, and the deformation in the LOS direction can lead to confusion.}
+
+The EGMS data used in this study include both ascending and descending Line-of-Sight (LOS) products, which represent ground displacements along the radar viewing direction. These LOS measurements were decomposed into vertical (Up–Down) and horizontal (East–West) components, enabling direct comparison with reference displacements derived from orthophotogrammetry (hereafter referred to as “Ortho”).
+
+Additionally, the study employed a Digital Elevation Model (DEM) and related metadata to account for topographic effects and to support geometric corrections. The combination of Calibrated (ascending and descending) EGMS products with ORTHO displacements allows for a comprehensive evaluation of both the vertical and horizontal deformation behavior of the structure. This integrated approach provides valuable insights into the dam’s mechanical response and contributes to the validation of satellite-based ground motion measurements in complex geotechnical settings.
+
+
+\begin{figure}[h!]
+    \centering
+    \begin{subfigure}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/planta.png}
+        %\caption{View from the upstream side.}
+        \label{fig:planta1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/planta2.jpg}
+        %\caption{View from the downstream side.}
+        \label{fig:planta2}
+    \end{subfigure}
+    \caption{Views of the Alqueva Dam from different perspectives.}
+    \label{fig:planta_combined}
+\end{figure}
+
+
+\subsubsection{Decomposition of Line-of-Sight displacements}
+
+To derive the vertical (dV) and horizontal (dH) displacement components over the Alqueva dam, a dedicated processing workflow was implemented using Python and geospatial libraries (Pandas, GeoPandas, NumPy, SciPy).
+The procedure combines calibrated ascending (ASC) and descending (DESC) InSAR datasets from the EGMS Level-2b product and validates the decomposed components against the orthogonal vertical (U) and east–west (E) displacements provided by the EGMS Level-3 (ORTHO) product.
+
+\paragraph{Data reading and spatial filtering}
+
+The calibrated ASC, DESC, and ORTHO datasets were imported into Python and spatially filtered to the dam and its immediate surroundings, defined by fixed coordinate limits in the ETRS89-LAEA (EPSG:3035) projection.
+This ensured consistent spatial referencing across all datasets and reduced the computational load to the relevant monitoring area.
+
+\begin{figure}[h!]  % h! tenta colocar a figura aqui
+    \centering
+    \includegraphics[width=\textwidth]{figures/asc_desc_points.png}  % largura total
+    \caption{View of the dam and initial ASC/DESC point distribution maps illustrate the area of interest and the spatial coverage of the datasets.}
+    \label{fig:asc_desc}  % referência no texto
+\end{figure}
+
+
+\paragraph{Time-series reshaping}
+
+The displacement columns in the ASC, DESC, and ORTHO datasets were reshaped into a long-format table, with one row per spatial point and acquisition date. This format facilitated temporal interpolation and subsequent synchronization of datasets acquired on different dates.
+
+
+\paragraph{Temporal interpolation}
+Since ASC and DESC acquisitions are collected on distinct dates, a common set of monthly timestamps was defined. Linear interpolation was applied to generate displacement values for both orbits at the same epoch. This ensured temporal consistency and enabled direct comparison between ASC and DESC measurements.
+
+
+\paragraph{Spatial interpolation (IDW)}
+Since ASC and DESC pixels are not spatially coincident, the DESC displacements were interpolated onto the ASC grid using Inverse Distance Weighting (IDW).
+For each ASC point, the interpolation used the five nearest DESC neighbours within a 150 m radius, weighted by the inverse square of their distance.
+This step also interpolated the incidence angle (θ) and track angle (α) from the DESC geometry, ensuring that both ASC and DESC values correspond to the same ground location.
+
+
+\begin{figure}[h!]  % h! tenta colocar a figura aqui
+    \centering
+    \includegraphics[width=0.7\textwidth]{figures/selected_cells.png}  % largura total
+    \caption{VMap of grid cells and points after IDW interpolation, showing the spatial alignment of ASC and DESC points.}
+    \label{fig:cells}  % referência no texto
+\end{figure}
+
+
+\paragraph{Computation of geometric parameters ($\beta$ and $\gamma$)}
+
+Two auxiliary geometric parameters are defined for each interpolated ascending (ASC) point:
+
+\begin{itemize}
+  \item $\beta$ (orbital-geometry term) — computed as:
+  \begin{equation}
+    \beta = \arcsin\left( \cos(I) \cdot \cos(\text{latitude}) \right)
+  \end{equation}
+  where $I = 98.6^{\circ}$ is the Sentinel-1 orbit inclination.  
+  In this work, $\beta$ is used as a geometric correction term derived from the satellite orbital inclination and the point latitude.  
+  It is not a direct measurement of terrain slope aspect (i.e., not DEM-derived).  
+  It accounts for the relative orientation between the satellite orbit plane and the local observation latitude, consistent with the trigonometric formulation implemented in the processing code.
+
+  \item $\gamma$ (cross-track tilt) — represents the local topographic tilt perpendicular to the radar line-of-sight.  
+  Given the relatively flat topography of the dam area, $\gamma$ was set to zero ($\gamma = 0$), which simplifies the decomposition while introducing negligible error for this site.
+\end{itemize}
+
+\noindent
+\textit{Note:} If a DEM-based local slope/aspect correction were applied, $\beta$ would be replaced or augmented by the DEM-derived slope aspect, and $\gamma$ by the DEM-derived cross-track tilt.  
+In this study, those DEM corrections were not used.
+
+\paragraph{Decomposition of Line-of-Sight (LOS) displacements into vertical and horizontal components}
+
+\hl{\mbox{\parencite{ruiz-armenteros2023}} "In this project, we estimate the vertical and east-west displacements by using Detektia's decomposition software, which is based on the nearest neighbors’ decomposition. Taking the positions of one of the geometries as a reference, each point is paired with the nearest point in the other geometry. The only compliance that they have to fulfill is that the paired points are not separated more than a certain predefined distance threshold."}
+
+\hl{\mbox{\parencite{marchamalo-sacristan2023}} "Once the offsets were estimated and the ascending/descending pairs identified (in the case of ascending and descending dataset pairs), the decomposed movement could be computed using Equations (6) and (7), plotted, and exported."}
+
+
+Let $d_{\text{ASC}}$ and $d_{\text{DESC}}$ be the LOS displacements from ascending and descending passes, respectively.  
+Let $\theta_A$, $\theta_D$ be the local incidence angles (angle between LOS and vertical) for ASC and DESC, and $\alpha_A$, $\alpha_D$ their respective orbit azimuth (track) angles.
+
+\noindent The LOS measurements relate to the vertical and east–west horizontal components via:
+\begin{equation}
+\begin{cases}
+d_{\text{ASC}} = -d_V \cos\theta_A + d_H \sin\theta_A \cos(\alpha_A + \beta + \gamma) \\
+d_{\text{DESC}} = -d_V \cos\theta_D + d_H \sin\theta_D \cos(\alpha_D + \beta + \gamma)
+\end{cases}
+\end{equation}
+
+\noindent Solving this $2\times2$ trigonometric system yields the vertical and horizontal components:
+\begin{equation}
+d_V = \frac{d_{\text{DESC}} \sin\theta_A \cos(\beta - \gamma) + d_{\text{ASC}} \sin\theta_D \cos(\beta + \gamma)}
+{\cos\theta_A \sin\theta_D \cos(\beta - \gamma) + \cos\theta_D \sin\theta_A \cos(\beta + \gamma)}
+\end{equation}
+
+\begin{equation}
+d_H = \frac{d_{\text{DESC}} \cos\theta_A - d_{\text{ASC}} \cos\theta_D}
+{\cos\theta_A \sin\theta_D \cos(\beta - \gamma) + \cos\theta_D \sin\theta_A \cos(\beta + \gamma)}
+\end{equation}
+
+\noindent These expressions match the implementation used in the processing code (with $\gamma = 0$ for this study).
+
+Assumptions and implications:
+
+\begin{itemize}
+  \item $\beta$ interpretation: $\beta$ is defined as an orbital-geometry term computed from orbit inclination and latitude (not DEM slope aspect). This matches the code implementation and avoids confusion with terrain aspect.
+  \item $\gamma = 0$: Assuming zero cross-track tilt is reasonable for the relatively flat dam area. For steep abutments, $\gamma$ should be estimated from a DEM.
+  \item IDW interpolation (DESC → ASC): Spatial interpolation introduces estimation error where data are sparse. The chosen radius and neighbour selection mitigate this, but coherence masks and spatial distributions should be inspected.
+  \item {Sensitivity:} Radar LOS is more sensitive to vertical motion than to east–west horizontal motion. Thus, $d_V$ estimates are more robust, while $d_H$ typically exhibits larger uncertainties.
+\end{itemize}
+
+
+\renewcommand{\arraystretch}{1} % mantém espaçamento entre linhas
+\begin{table}[h!]
+    \centering
+    \caption{Summary of symbols and parameters used in the LOS decomposition.}
+    \label{tab:los_parameters}
+    \begin{tabular}{p{2.5cm}p{4.5cm}<{\raggedright}p{4.5cm}<{\raggedright}p{4.5cm}<{\raggedright}}
+        \toprule
+        \textbf{Symbol} & \textbf{Meaning} & \textbf{Source in code} & \textbf{Comment} \\ 
+        \midrule
+        $d_{ASC}$, $d_{DESC}$ & Line-of-sight (LOS) displacements from ascending and descending orbits & \texttt{disp}, \texttt{disp\_idw} columns & Original InSAR data (ASC/DESC) \\
+        \midrule
+        $\theta_A$, $\theta_D$ & Incidence angle (between LOS and vertical) & \texttt{incidence\_angle}, \texttt{theta\_desc} & Retrieved from EGMS metadata \\
+        \midrule
+        $\alpha_A$, $\alpha_D$ & Azimuth angle of the satellite orbit (track angle) & \texttt{track\_angle}, \texttt{alpha\_desc} & Also obtained from EGMS metadata \\
+        \midrule
+        $\beta$ & Orbital geometric correction term (simplified) & \texttt{np.arcsin(...)} function & Not the surface aspect, but an approximate geometric factor \\
+        \midrule
+        $\gamma$ & Cross-track surface tilt & Set to 0 & Assumes flat terrain \\
+        \midrule
+        $d_V$, $d_H$ & Vertical (U) and horizontal (E–W) displacements & Computed by trigonometric decomposition & Final results, compared with ORTHO data \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+
+This formulation ensures that displacements are correctly projected onto the vertical and horizontal reference frame, considering local terrain geometry. The decomposition was applied to each point within the dam area and aggregated into 100 m grid cells for subsequent comparison with the orthogonally derived displacements from the EGMS ORTHO products.
+
+\begin{figure}[h!]  % h! tenta colocar a figura aqui
+    \centering
+    \includegraphics[width=\textwidth]{figures/los_disp.png}  % largura total
+    \caption{Extended plots including original ASC and DESC LOS measurements.}
+    \label{fig:asc_desc_los}  % referência no texto
+\end{figure}
+
+
+\paragraph{Spatial aggregation into grid cells}
+The computed dV and dH components were aggregated into 100 m grid cells centered on the ORTHO points. This spatial aggregation ensured consistency between InSAR-derived components and independent orthogonal measurements and facilitated comparison across the dam body.
+
+\paragraph{Visualization and validation}
+Selected cells across the dam were analyzed in detail. For each cell, vertical and horizontal displacement time-series were plotted, comparing ASC/DESC LOS measurements, ASC/DESC IDW decomposed components, and ORTHO displacements.
+
+\begin{figure}[h!]  % h! tenta colocar a figura aqui
+    \centering
+    \includegraphics[width=\textwidth]{figures/valid_disp.png}  % largura total
+    \caption{Time-series plots of dV and dH from ASC/DESC IDW compared to ORTHO.}
+    \label{fig:asc_desc_valid}  % referência no texto
+\end{figure}
+
+
+\subsubsection{Validation with orthophoto-derived displacements}
+
+To evaluate the reliability of InSAR-derived displacements, both $d_V$ and $d_H$ components were compared to independent measurements obtained from orthophoto data.
+
+For each displacement direction, pairs of co-located observations were extracted, resulting in two datasets:
+\begin{itemize}
+    \item $d_V^{\text{InSAR}}$ vs. $d_V^{\text{Ortho}}$
+    \item $d_H^{\text{InSAR}}$ vs. $d_H^{\text{Ortho}}$
+\end{itemize}
+
+These datasets were analysed through scatter plots, and their correspondence was quantified using standard statistical metrics.
+
+
+\begin{figure}[h!]  % h! tenta colocar a figura aqui
+    \centering
+    \includegraphics[width=\textwidth]{figures/correl.png}  % largura total
+    \caption{Plots showing line-identity comparison and statistical validation metrics.}
+    \label{fig:asc_desc_correl}  % referência no texto
+\end{figure}
+
+
+\subsubsection{Accuracy assessment metrics}
+
+The consistency between InSAR and Ortho displacements was evaluated using RMSE, MAE, and Pearson’s $r$, measuring respectively the average error, absolute deviation, and linear correlation between datasets.
+
+\begin{itemize}[left=1em,labelsep=0.5em,itemsep=0.5em]
+    \item Root Mean Square Error (RMSE): 
+    \begin{equation}
+        \text{RMSE} = \sqrt{\frac{1}{n} \sum_{i=1}^{n} \left( y_i - \hat{y}_i \right)^2 }
+    \end{equation}
+    which measures the average magnitude of the error in millimetres.
+
+    \item Mean Absolute Error (MAE): 
+    \begin{equation}
+        \text{MAE} = \frac{1}{n} \sum_{i=1}^{n} \left| y_i - \hat{y}_i \right|
+    \end{equation}
+
+    \item Pearson Correlation Coefficient ($r$):
+    \begin{equation}
+        r = \frac{\text{cov}(y_i, \hat{y}_i)}{\sigma_y \, \sigma_{\hat{y}}}
+    \end{equation}
+\end{itemize}
+
+
+
+\begin{figure}[h!]  % h! tenta colocar a figura aqui
+    \centering
+    \includegraphics[width=\textwidth]{figures/correl_2.png}  % largura total
+    \caption{....}
+    \label{fig:asc_desc_correl_2}  % referência no texto
+\end{figure}
+
+
+\subsection{Clustering and Pattern Analysis}
+
+\subsubsection{overview}
+
+Clustering techniques were applied to identify spatial and temporal patterns of deformation within the InSAR-derived displacement datasets. These unsupervised machine learning methods enable the grouping of areas with similar deformation behaviour, facilitating the identification of zones with homogeneous motion, potential structural anomalies, or early indicators of instability.
+
+In this study, both spatial clustering (using average displacement values) and temporal clustering (using time-series of deformation) were implemented. The main algorithms adopted were K-Means and Hierarchical Clustering using DTW distance.
+
+\subsubsection{K-Means Clustering}
+
+The K-Means algorithm was first employed to partition the InSAR displacement time-series into a predefined number of clusters based on their overall temporal similarity.
+This method minimizes intra-cluster variance by iteratively assigning each time-series to the nearest cluster centroid and recalculating centroids until convergence.
+The optimal number of clusters kwas determined through the Silhouette Score and the Elbow Method, ensuring a balance between cluster compactness and separation.
+K-Means provided an efficient way to identify dominant deformation behaviours—such as stable, subsiding, or uplifting areas—serving as a first-level classification of the dataset.
+
+\begin{figure}[h!]
+    \centering
+    \begin{subfigure}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/selected_cells.png}
+        \caption{Study Area: Grid cells and InSAR observations. White points show the ortho points; colored points represent the processed ascending and descending orbit acquisitions combined.}
+        \label{fig:planta1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figures/k_means.png}
+        \caption{K-Means clustering results for vertical displacement (dV) time-series. Each color represents a cluster of grid cells with similar temporal deformation patterns.}
+        \label{fig:planta2}
+    \end{subfigure}
+    \caption{Overview of the study area and cluster analysis.}
+    \label{fig:k_means_tmp}
+\end{figure}
+
+\begin{figure}[h!]  % h! tenta colocar a figura aqui
+    \centering
+    \includegraphics[width=\textwidth]{figures/k_means_temp.png}  % largura total
+    \caption{Mean vertical displacement (dV) per cluster with smoothed temperature (black line).}
+    \label{fig:temp}  % referência no texto
+\end{figure}
+
+\begin{figure}[h!]  % h! tenta colocar a figura aqui
+    \centering
+    \includegraphics[width=\textwidth]{figures/k_means_nivel.png}  % largura total
+    \caption{Mean vertical displacement (dV) per cluster with reservoir water level (black line).}
+    \label{fig:nivel}  % referência no texto
+\end{figure}
+
+\begin{figure}[h!]  % h! tenta colocar a figura aqui
+    \centering
+    \includegraphics[width=\textwidth]{figures/k_means_prec.png}  % largura total
+    \caption{Mean vertical displacement (dV) per cluster with precipitation (blue bars)}
+    \label{fig:prec}  % referência no texto
+\end{figure}
+
+
+\subsubsection{Hierarchical Clustering using DTW Distance}
+
+To complement the partition-based results of K-Means, Hierarchical Clustering using Dynamic Time Warping (DTW) distance was applied to further explore the nested relationships among deformation time-series. Unlike conventional Euclidean metrics, DTW accounts for time shifts and non-linear temporal variations, making it particularly suited for deformation signals influenced by seasonal or delayed processes.
+
+DTW measures the similarity between two sequences $X=(x_1, \dots, x_n)$ and $Y=(y_1, \dots, y_m)$ by finding the optimal alignment path $w$ that minimizes the cumulative distance:
+
+\begin{equation}
+\text{DTW}(X,Y) = \min_{w} \sum_{(i,j) \in w} \| x_i - y_j \|
+\end{equation}
+
+The hierarchical algorithm begins by treating each time-series as an individual cluster and successively merges them based on their DTW-based distance, according to a chosen linkage criterion (e.g., average or Ward’s method). The resulting dendrogram provides a visual representation of cluster hierarchy, revealing groups of time-series that share similar deformation dynamics. The dendrogram was cut at the level that maximized the Silhouette Score, ensuring well-separated and physically meaningful groupings.
+
+This combined DTW–Hierarchical approach offered:
+\begin{itemize}[left=1em,labelsep=0.5em,itemsep=0.5em]
+    \item A detailed visualization of relationships among deformation patterns,
+    \item The ability to detect gradual transitions between deformation regimes, and
+    \item Independent validation of the K-Means results.
+\end{itemize}
+
+
+\subsubsection{Temporal Decomposition of Clustered Time-Series}
+
+To further explore the temporal dynamics of the displacement signals, STL decomposition was applied to the cluster-mean series from both K-Means and DTW-Hierarchical clustering. Trend, seasonal, and residual components are presented for each cluster.
+
+\begin{figure}[h!]  % h! tenta colocar a figura aqui
+    \centering
+    \includegraphics[width=\textwidth]{figures/stl.png}  % largura total
+    \caption{STL decomposition of mean vertical displacement (dV) per cluster: trend (top), seasonal component (middle), residuals (bottom). Cluster colours correspond to K-Means results.}
+    \label{fig:k_means_stl}  % referência no texto
+\end{figure}
+
+
+Overall, the use of K-Means and DTW-based Hierarchical Clustering enabled a comprehensive understanding of deformation behaviour—from dominant regional trends to subtle local variations—supporting a more robust interpretation of the InSAR-derived displacement field.
+
+
+
+\section{Conclusion}
+Summarize key points and future work.
+
+Data availability:
+
+The datasets analysed during the current study are publicly available. Interferometric data are provided by the European 470 Ground Motion Service (EGMS) (https://egms.land.copernicus.eu/),
+
+%\section{References}
+\setlength{\bibitemsep}{1em}
+\printbibliography
+
+\end{document}
